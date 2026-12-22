@@ -422,7 +422,7 @@ speller:
     - derive/^Gnan$/Fnan/
     - derive/^Gnau$/Fnau/
     - derive/^Gne$/Fner/
-    - derive/^Gnen$/Fnjern/
+    - derive/^Gnen$/Fnern/
     - derive/^Gneng$/Fnerng/
     - derive/^Gng$/Fng/
     - derive/^Gnga$/Fnga/
@@ -443,14 +443,14 @@ speller:
     - derive/^Gngêk$/Fngeh/
     - derive/^Gngên$/Fngen/
     - derive/^Gni$/Fnji/
-    - derive/^Gnia$/Fnia/
+    - derive/^Gnia$/Fnja/
     - derive/^Gniak$/Fnjah/
-    - derive/^Gnian$/Fnian/
+    - derive/^Gnian$/Fnjan/
     - derive/^Gniang$/Fnjang/
     - derive/^Gniau$/Fnjau/
     - derive/^Gnieu$/Fnjeru/
-    - derive/^Gnik$/Fnih/
-    - derive/^Gnin$/Fnin/
+    - derive/^Gnik$/Fnjih/
+    - derive/^Gnin$/Fnjin/
     - derive/^Gniu$/Fnju/
     - derive/^Gniuk$/Fnjuh/
     - derive/^Gniê$/Fnje/
@@ -471,7 +471,6 @@ speller:
     - derive/^Gnyuon$/Fnjyon/
     - derive/^Gnyuêk$/Fnjyeh/
     - derive/^Gnyuên$/Fnjyen/
-    - derive/^Gnêi$/Fnjei/
     - derive/^Gnên$/Fnen/
     - derive/^Go$/Fo/
     - derive/^Gpa$/Fpha/
