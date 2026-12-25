@@ -1,7 +1,7 @@
 schema:
   schema_id: konny_yikyan-henfeng_II_new_rel
   name: yikyan-henfeng
-  version: "1.4.1"
+  version: "1.4.3"
 translator:
   dictionary: gannyu_yikyan-henfeng_new_rel
   prism: konny_yikyan-henfeng_II_new_rel
